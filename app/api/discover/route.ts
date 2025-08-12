@@ -11,7 +11,7 @@ const DiscoverRequestSchema = z.object({
   sessionId: z.string().uuid().optional(),
   agentConfig: z.object({
     companyDiscoveryPrompt: z.string().optional(),
-    maxResults: z.number().min(1).max(50).optional(),
+    maxResults: z.number().min(1).optional(),
     includeCompetitors: z.boolean().optional(),
     focusOnRecent: z.boolean().optional(),
   }).optional(),

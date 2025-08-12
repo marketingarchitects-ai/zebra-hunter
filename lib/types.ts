@@ -104,7 +104,7 @@ export const SearchCriteriaSchema = z.object({
   }).optional(),
   
   // Search parameters
-  maxResults: z.number().min(1).max(1000).default(50),
+  maxResults: z.number().min(1).default(50),
   prioritizeRecent: z.boolean().default(true),
   includeStartups: z.boolean().default(true),
   
@@ -139,7 +139,7 @@ export type ResearchSession = z.infer<typeof ResearchSessionSchema>;
 
 // Agent Configuration Schema
 export const AgentConfigSchema = z.object({
-  model: z.enum(['o4-mini', 'gpt-4.1-mini', 'gpt-4o', 'gpt-4o-mini']).default('gpt-4.1-mini'),
+  model: z.enum(['gpt-4o', 'gpt-4o-mini', 'gpt-4.1', 'gpt-4.1-mini', 'o3-mini', 'o4-mini', 'gpt-5-2025-08-07']).default('gpt-4o'),
   temperature: z.number().min(0).max(2).default(0.7),
   maxTokens: z.number().min(1).max(4096).default(2000),
   customPrompt: z.string().optional(),

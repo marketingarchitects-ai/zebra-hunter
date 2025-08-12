@@ -44,3 +44,7 @@ Created comprehensive `agents.md` file with:
 3. Add caching layer to avoid redundant searches
 4. Test with 5-10 companies before scaling to 50-100
 5. Consider CRM integration for automated data entry
+
+## Important Notes
+- **Model Availability**: Always assume newer OpenAI models may exist beyond current knowledge. Models like 'o3-mini', 'o4-mini', 'gpt-5-2025-08-07' should be considered valid if specified in code.
+- **MVP Focus**: This is an MVP - prioritize functionality over security/accessibility for now

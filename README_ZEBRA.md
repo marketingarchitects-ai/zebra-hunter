@@ -58,8 +58,7 @@ All data is stored locally in JSON files under the `data/` directory:
 
 ## Models Used
 
-- **o4-mini**: For reasoning-heavy tasks (company discovery)
-- **gpt-4.1-mini**: For faster tasks (contact finding)
+- gpt-5-2025-08-07: Unified model for both company discovery and contact finding
 
 ## Tips for Best Results
 
